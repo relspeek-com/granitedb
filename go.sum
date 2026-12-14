@@ -1,0 +1,4 @@
+github.com/DanielSvub/stream v1.0.1 h1:lMoBDZcfchnvMXTFwUm9dVNJ1VkaATHs/z/u6w9bxjU=
+github.com/DanielSvub/stream v1.0.1/go.mod h1:2WPXazc2xizTYIM8uyybVwpTCynt6sRmUrqXXDlfFjI=
+github.com/relspeek-com/granitedb-indexes v0.1.0 h1:nEme94Wg/BFpk50lMcm9h8oo+C6E1Ma5Idi1fxzM4Fc=
+github.com/relspeek-com/granitedb-indexes v0.1.0/go.mod h1:rB6DINnSImZh/ZbkkxbDCqEz5ulGCsSEDtvMw1jcdPA=

@@ -1,0 +1,5 @@
+*.bin
+cpu.pprof
+result.json
+/main
+/wal
